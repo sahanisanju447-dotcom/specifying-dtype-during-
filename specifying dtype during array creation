@@ -1,0 +1,80 @@
+# print("----------------------------------------Specifying dtype during array creation----------------------------------------")
+# print("----------------------------------------Question No.1----------------------------------------")
+# Create a Numpy array containing [10,20,30,40,50] with the data dype np.float32.Display the array and its data type
+
+# import numpy as np
+# arr1 = np.array([10,20,30,40,50],dtype=np.float32)
+# print("Array = ",arr1)
+# print("Its data type is = ",arr1.dtype)
+# print("----------------------------------------Question No.2----------------------------------------")
+# Create a numpy array containing [5,10,15,20]. With the data type np.int32.Display the array and its data type
+# import numpy as np
+# arr2 = np.array([5,10,15,20],dtype=np.int32)
+# print("Array is = ",arr2)
+# print("its data type = ",arr2.dtype)
+
+# print("----------------------------------------Question No.3----------------------------------------")
+#Create a numpy array containing [1,2,3] with the data type np.float 64 . Display the array and its data type 
+# import numpy as np
+# arr3 = np.array([1,2,3],dtype=np.float64)
+# print("Array = ",arr3)
+# print("Its Data type = ",arr3.dtype)
+
+# print("----------------------------------------Question No.4----------------------------------------")
+# Create a two dimensional array of zeros with 2 rows and 3 coloums using the data type np.int 32.Display the array and its data type 
+# import numpy as np
+# arr4 = np.zeros([2,3],dtype=np.int32)
+# print("Array is = \n",arr4)
+# print("Its data type = ",arr4.dtype)
+
+# print("----------------------------------------Question No.5----------------------------------------")
+# Create a numpy array containing five ones using the data type np.float32 display the array and its data type
+# import numpy as np
+# arr5 = np.ones(5,dtype=np.float32)
+# print("Array is = ",arr5)
+# print("Its data type is = ",arr5.dtype)
+
+# print("----------------------------------------Question No.6----------------------------------------")
+#Create a numpy array containing the boolean value [True,False,True,False] using the data type np.bool_.Display the array and its data type
+# import numpy as np
+# arr6 = np.array([True,False,True,False],dtype=np.bool_)
+# print("Array is = ",arr6)
+# print("Its data type is = ",arr6.dtype)
+
+# print("----------------------------------------Question No.7----------------------------------------")
+#Create a numpy array containing [100,200,300]with the data type np.int64. Display the array and its data type
+# import numpy as np
+# arr7 = np.array([100,200,300],dtype=np.int64)
+# print("Array is = ",arr7)
+# print("Its data type is= ",arr7.dtype)
+
+# print("----------------------------------------Question No.8----------------------------------------")
+# Create a two dimensional array of ones with 2 rows and 2 columns using the data type np.int 32. Display the array and its data type 
+# import numpy as np
+# arr8 = np.ones([2,2],dtype=np.int32)
+# print("Array is = \n",arr8)
+# print("Its data type is = ",arr8.dtype)
+
+# print("----------------------------------------Question No.9----------------------------------------")
+# Create a numpy array containing [2.5,5.5,7.5,10.5].with the data type np.float64 Display the array and its data type 
+import numpy as np
+# arr9 = np.array([22.5,5.5,7.5,10.5],dtype=np.float64)
+# print("Array is = ",arr9)
+# print("Its data type is = ",arr9.dtype)
+
+# print("----------------------------------------Question No.10----------------------------------------")
+# Create three Numpy arrays from the values[10,20,30]using np.int32,np.float32,and np.float64 respectively.display all three arrays and their data type
+
+# import numpy as np
+# arr10 = np.array([10,20,30],dtype=np.int32)
+# arr10a = np.array([10,20,30],dtype=np.float32)
+# arr10b = np.array([10,20,30],dtype=np.float64)
+
+# print("Array1 = ",arr10)
+# print("Its data type = ",arr10.dtype)
+# print("\n")
+# print("Array2 = ",arr10a)
+# print("Its data type = ",arr10a.dtype)
+# print("\n")
+# print("Array3 = ",arr10b)
+# print("Its data type = ",arr10b.dtype)
